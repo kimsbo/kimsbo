@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+안녕하세요 영남대학교 정보통신공학전공 22학번 김승보입니다.
 <!--
 **kimsbo/kimsbo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
